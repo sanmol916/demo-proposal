@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A question for you… 💍</title>
+  <meta name="description" content="There's something I've wanted to ask you." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital@0;1&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="stars" id="stars" aria-hidden="true"></div>
+
+  <!-- STEP 1: intro -->
+  <section class="stage active" id="step1" data-step="1">
+    <div class="stage-inner">
+      <p class="eyebrow" id="introKicker"></p>
+      <h1 class="big" id="introTitle"></h1>
+      <p class="lead" id="introText"></p>
+      <button class="btn" data-next="2">Continue →</button>
+    </div>
+  </section>
+
+  <!-- STEP 2: build up (reasons) -->
+  <section class="stage" id="step2" data-step="2">
+    <div class="stage-inner">
+      <h2 class="med" id="reasonsTitle"></h2>
+      <ul class="reasons" id="reasonsList"></ul>
+      <button class="btn" data-next="3" id="reasonsNext"></button>
+    </div>
+  </section>
+
+  <!-- STEP 3: the question -->
+  <section class="stage" id="step3" data-step="3">
+    <div class="stage-inner">
+      <div class="ring" id="ring" aria-hidden="true">
+        <div class="ring-band"></div><div class="ring-gem"></div>
+      </div>
+      <h1 class="big question" id="questionText"></h1>
+      <div class="answer" id="answer">
+        <button class="btn btn-yes" id="yesBtn"></button>
+        <button class="btn btn-no" id="noBtn"></button>
+      </div>
+      <div class="celebrate" id="celebrate" hidden>
+        <h2 id="yesTitle"></h2>
+        <p id="yesText"></p>
+      </div>
+    </div>
+  </section>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
